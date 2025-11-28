@@ -1,0 +1,72 @@
+[
+  {
+    "Sourcefile": null,
+    "Include": "",
+    "Includepath": "C:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.6\\cores\\arduino"
+  },
+  {
+    "Sourcefile": null,
+    "Include": "",
+    "Includepath": "C:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.6\\variants\\standard"
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Temp\\arduino\\sketches\\D95D90B724E8FE5BCEC8E4403371C6A5\\sketch\\FinalCode.ino.cpp",
+    "Include": "OneWire.h",
+    "Includepath": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\OneWire"
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Temp\\arduino\\sketches\\D95D90B724E8FE5BCEC8E4403371C6A5\\sketch\\FinalCode.ino.cpp",
+    "Include": "DFRobot_LCD.h",
+    "Includepath": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\DFRobot_LCD-master"
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Temp\\arduino\\sketches\\D95D90B724E8FE5BCEC8E4403371C6A5\\sketch\\FinalCode.ino.cpp",
+    "Include": "LiquidCrystal_I2C.h",
+    "Includepath": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\Arduino-LiquidCrystal-I2C-library-master"
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Temp\\arduino\\sketches\\D95D90B724E8FE5BCEC8E4403371C6A5\\sketch\\FinalCode.ino.cpp",
+    "Include": "DallasTemperature.h",
+    "Includepath": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\DallasTemperature"
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Temp\\arduino\\sketches\\D95D90B724E8FE5BCEC8E4403371C6A5\\sketch\\FinalCode.ino.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\OneWire\\OneWire.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\DFRobot_LCD-master\\DFRobot_LCD.cpp",
+    "Include": "Wire.h",
+    "Includepath": "C:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.6\\libraries\\Wire\\src"
+  },
+  {
+    "Sourcefile": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\DFRobot_LCD-master\\DFRobot_LCD.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\Arduino-LiquidCrystal-I2C-library-master\\LiquidCrystal_I2C.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries\\DallasTemperature\\DallasTemperature.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.6\\libraries\\Wire\\src\\Wire.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "C:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.6\\libraries\\Wire\\src\\utility\\twi.c",
+    "Include": "",
+    "Includepath": null
+  }
+]

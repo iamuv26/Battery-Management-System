@@ -1,0 +1,3 @@
+#define SECRET_SSID "iamuv26"
+#define SECRET_OPTIONAL_PASS "HBTU26@63"
+#define SECRET_DEVICE_KEY "9odOrE#o8hvz4YaU05pwcqBjj"

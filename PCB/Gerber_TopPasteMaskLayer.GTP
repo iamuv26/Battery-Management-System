@@ -1,0 +1,23 @@
+G04 Layer: TopPasteMaskLayer*
+G04 EasyEDA v6.5.42, 2024-03-06 17:12:19*
+G04 0a4d680d0d2641508d69729038edefb0,cbc79e325ce84f3a9b1e838397513eed,10*
+G04 Gerber Generator version 0.2*
+G04 Scale: 100 percent, Rotated: No, Reflected: No *
+G04 Dimensions in millimeters *
+G04 leading zeros omitted , absolute positions ,4 integer and 5 decimal *
+%FSLAX45Y45*%
+%MOMM*%
+
+%ADD10R,2.4500X1.3000*%
+
+%LPD*%
+D10*
+G01*
+X12776301Y10171059D03*
+G01*
+X12776301Y9661077D03*
+G01*
+X11836298Y9661077D03*
+G01*
+X11836298Y10171059D03*
+M02*

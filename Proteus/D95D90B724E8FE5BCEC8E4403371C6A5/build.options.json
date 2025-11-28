@@ -1,0 +1,11 @@
+{
+  "additionalFiles": "",
+  "builtInLibrariesFolders": "C:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\libraries",
+  "builtInToolsFolders": "",
+  "compiler.optimization_flags": "",
+  "customBuildProperties": "build.warn_data_percentage=75",
+  "fqbn": "arduino:avr:uno",
+  "hardwareFolders": "c:\\Users\\Sooraj\\AppData\\Local\\Arduino15\\packages",
+  "otherLibrariesFolders": "c:\\Users\\Sooraj\\Documents\\Arduino\\libraries",
+  "sketchLocation": "C:\\Users\\Sooraj\\Desktop\\Battery Management System\\Proteus\\FinalCode"
+}
